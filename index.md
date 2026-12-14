@@ -54,7 +54,8 @@ Reminders are scheduled locally on your device. Versal does not use a push serve
 - **Export.** Settings → Your data → Export creates a file with your journal, prayer requests, favorites and collections. You choose where the file goes.
 - **Delete.** Settings → Your data → Delete all removes Versal's data from your device and from your private iCloud.
 - **Notifications.** You can turn reminders off in Settings or in iOS Settings.
-- **Sharing.** When you share a verse, Versal passes it to the iOS share sheet. What happens next depends on the app you share to.
+- **Sharing.** When you share a verse or a note, Versal passes it to the iOS share sheet. What happens next depends on the app you share to. Shared verses and notes end with a link to get Versal.
+- **Notes sent as a link.** If you choose **Send to a Versal user**, the note (its title, passages and text, but never its mood) is placed inside the link itself, after the "#". Whoever opens the link sees the note on a Versal web page, which reads it in their browser. Browsers don't send that part of a link to the web server, so the note isn't sent to or stored by Versal. Anyone you send the link to, or who they pass it on to, can read the note.
 
 ## 3. Third-party services
 
