@@ -17,7 +17,7 @@ title: Versal Privacy Policy
 
 **Developer:** Emmanuel Omokagbo
 
-**Contact:** emmanuel.omokagbo@gmail.com
+**Contact:** hello@emmanuelomokagbo.com
 
 Versal is a Bible verse app for iPhone and Android. You pick how you feel, and it suggests verses. This policy explains what Versal stores, what it sends off your device, and what you can do about it.
 
@@ -101,7 +101,7 @@ Mood check-ins, journal entries and prayer requests can reveal how you are doing
 
 ## 5. Children
 
-Versal is not intended for anyone under 14. I do not knowingly collect personal information from anyone under 14. If you believe someone under 14 has used Versal, contact me at **emmanuel.omokagbo@gmail.com** and I will help.
+Versal is not intended for anyone under 14. I do not knowingly collect personal information from anyone under 14. If you believe someone under 14 has used Versal, contact me at **hello@emmanuelomokagbo.com** and I will help.
 
 ## 6. Changes to this policy
 
@@ -109,4 +109,4 @@ If this policy changes, I will update the effective date at the top and publish 
 
 ## 7. Contact
 
-For questions about this policy or your data, email **emmanuel.omokagbo@gmail.com**.
+For questions about this policy or your data, email **hello@emmanuelomokagbo.com**.
